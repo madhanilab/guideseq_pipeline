@@ -1,0 +1,10 @@
+# scratch + output: reads, trimmed reads, counts, MAGeCK results all live under run/
+run/*
+!run/.gitkeep
+
+# read files and pickled count objects, wherever they end up
+*.fastq
+*.fastq.gz
+*.pickle
+
+__pycache__/
